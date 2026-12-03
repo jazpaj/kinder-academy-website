@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261204">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -120,6 +120,10 @@
         <p>Our care doesn't stop when the school bell rings. We offer transportation to and from school, homework assistance and after-school activities for children up to 12 years old, plus breakfast, lunch and an afternoon snack every day. Financial aid is available for families who qualify.</p>
       </div>
       <button class="link-btn" type="button" data-toggle="aboutMore" aria-expanded="false" aria-controls="aboutMore">Read More…</button>
+      <a class="vid-row" href="videos/meet-kinder.mp4" data-video="Meet Kinder Learning Academy" aria-label="Play video: Meet Kinder Learning Academy (0:35)">
+        <span class="vid"><img src="images/video-meet-kinder.jpg" alt="" loading="lazy" width="640" height="1138"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
+        <span class="vid-row__body"><span class="vid-row__title">Meet Kinder Learning Academy</span><span>See how a smaller center gives us the chance to really know the children in our care.</span><span class="vid-row__cta">Watch video <span aria-hidden="true">·</span> 0:35</span></span>
+      </a>
     </div>
 
   </div>
@@ -198,7 +202,7 @@
           </ul>
           <a href="#tuition" class="link-btn" data-program="Preschool (3 – 4 yrs)">Ask about preschool openings →</a>
         </div>
-        <img src="images/classroom.jpg" alt="" loading="lazy">
+        <a class="vid " href="videos/first-friendships.mp4" data-video="First Friendships at Preschool" aria-label="Play video: First Friendships at Preschool (0:35)"><img src="images/video-first-friendships.jpg" alt="" loading="lazy" width="800" height="600"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time" aria-hidden="true">0:35</span></a>
       </div>
       <div class="prog-panel" id="prog-prek" role="tabpanel" aria-labelledby="btn-prek" tabindex="0" hidden>
         <div>
@@ -239,8 +243,15 @@
 <section class="section section--tight" id="reviews" aria-labelledby="reviewsTitle">
   <div class="container">
     <h2 class="h2--sm-gap">Hear From Our Families</h2>
-    <p class="intro">Nobody knows Kinder Learning Academy better than the parents who trust us every day. <span class="sample-flag">Sample reviews for preview only</span></p>
-    <h3 class="h-sub" id="reviewsTitle">Family Reviews</h3>
+    <p class="intro">Nobody knows Kinder Learning Academy better than the parents who trust us every day.</p>
+    <div class="story">
+      <a class="vid " href="videos/parent-story.mp4" data-video="A Parent's Story" aria-label="Play video: A Parent's Story (1:00)"><img src="images/video-parent-story.jpg" alt="" loading="lazy" width="900" height="634"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time" aria-hidden="true">1:00</span></a>
+      <div>
+        <h3 class="h-sub">A Parent's Story</h3>
+        <p>Hear from a Kinder Learning Academy parent about choosing our center, the changes they've seen in their child, and how teachers keep them in the loop.</p>
+      </div>
+    </div>
+    <h3 class="h-sub" id="reviewsTitle">Family Reviews <span class="sample-flag">Sample reviews for preview only</span></h3>
     <div class="quotes" aria-roledescription="carousel" aria-label="Family reviews">
       <button class="quotes__arrow" type="button" data-dir="-1" aria-label="Previous review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
       <div class="quotes__viewport">
@@ -374,7 +385,7 @@
       </div>
       <button class="link-btn" type="button" data-toggle="philMore" aria-expanded="false" aria-controls="philMore">Read More…</button>
     </div>
-    <img class="phil__img" src="images/kids-shelf.jpg" alt="Children playing and learning together in a Kinder Learning Academy classroom" loading="lazy" width="380" height="380">
+    <a class="vid vid--tall phil__vid" href="videos/what-makes-us-different.mp4" data-video="What Makes Us Different" aria-label="Play video: What Makes Us Different (0:37)"><img src="images/video-what-makes-us-different.jpg" alt="" loading="lazy" width="640" height="1138"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time" aria-hidden="true">0:37</span></a>
   </div>
 </section>
 
@@ -384,6 +395,10 @@
   <div class="tour-wrap__shape tour-wrap__shape--r" aria-hidden="true"></div>
   <div class="container">
     <h2 id="tourTitle">Schedule a Tour</h2>
+    <div class="tour-tip"><a class="vid-row" href="videos/tour-questions.mp4" data-video="Three Questions to Ask on a Tour" aria-label="Play video: Three Questions to Ask on a Tour (0:37)">
+        <span class="vid"><img src="images/video-tour-questions.jpg" alt="" loading="lazy" width="640" height="1138"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
+        <span class="vid-row__body"><span class="vid-row__title">Three Questions to Ask on a Tour</span><span>A quick guide to help you picture your child's day before you visit.</span><span class="vid-row__cta">Watch video <span aria-hidden="true">·</span> 0:37</span></span>
+      </a></div>
     <form class="tour" id="tourForm" data-subject="Tour Request" novalidate>
       <div class="tour__appt">
         <p class="tour__eyebrow">Appointment</p>
@@ -426,39 +441,20 @@
   <div class="container">
     <h2 id="newsTitle" class="center-h">Latest From Kinder Learning Academy</h2>
     <div class="posts">
-      <a class="post" href="https://www.facebook.com/kinderacademyaz/reels" target="_blank" rel="noopener">
-        <span class="post__img"><img src="images/classroom.jpg" alt="" loading="lazy"></span>
-        <span class="post__body">
-          <span class="tag">Curriculum</span>
-          <span class="post__title">Learning Through Discovery &amp; Play With The Creative Curriculum</span>
-          <span class="post__meta">Kinder Learning Academy <span aria-hidden="true">·</span> Facebook</span>
-        </span>
+      <a class="post" href="videos/your-childs-day.mp4" data-video="Looking for a Preschool in Laveen?" aria-label="Play video: Looking for a Preschool in Laveen? (0:32)">
+        <span class="vid vid--tall"><img src="images/video-your-childs-day.jpg" alt="" loading="lazy" width="640" height="1138"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time" aria-hidden="true">0:32</span></span>
+        <span class="post__body"><span class="tag">Classrooms</span><span class="post__title">Looking for a Preschool in Laveen?</span></span>
       </a>
-      <a class="post" href="https://www.facebook.com/kinderacademyaz/reels" target="_blank" rel="noopener">
-        <span class="post__img"><img src="images/reading-rug.jpg" alt="" loading="lazy"></span>
-        <span class="post__body">
-          <span class="tag">Programs</span>
-          <span class="post__title">Montessori or Traditional Preschool? Pick What Fits Your Child</span>
-          <span class="post__meta">Kinder Learning Academy <span aria-hidden="true">·</span> Facebook</span>
-        </span>
+      <a class="post" href="videos/finding-a-preschool.mp4" data-video="Making the First Step Easier" aria-label="Play video: Making the First Step Easier (0:33)">
+        <span class="vid vid--tall"><img src="images/video-finding-a-preschool.jpg" alt="" loading="lazy" width="640" height="1138"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time" aria-hidden="true">0:33</span></span>
+        <span class="post__body"><span class="tag">Enrollment</span><span class="post__title">Making the First Step Easier</span></span>
       </a>
-      <a class="post" href="https://www.facebook.com/kinderacademyaz/reels" target="_blank" rel="noopener">
-        <span class="post__img"><img src="images/playground.jpg" alt="" loading="lazy"></span>
-        <span class="post__body">
-          <span class="tag">School Age</span>
-          <span class="post__title">School Rides, Homework Help &amp; After-School Fun</span>
-          <span class="post__meta">Kinder Learning Academy <span aria-hidden="true">·</span> Facebook</span>
-        </span>
-      </a>
-      <a class="post" href="https://www.facebook.com/kinderacademyaz/reels" target="_blank" rel="noopener">
-        <span class="post__img"><img src="images/building.jpg" alt="" loading="lazy"></span>
-        <span class="post__body">
-          <span class="tag">Enrollment</span>
-          <span class="post__title">Admissions Open for Ages 4 Weeks – 12 Years</span>
-          <span class="post__meta">Kinder Learning Academy <span aria-hidden="true">·</span> Facebook</span>
-        </span>
+      <a class="post" href="videos/what-matters-most.mp4" data-video="What Matters Most to You" aria-label="Play video: What Matters Most to You (0:25)">
+        <span class="vid vid--tall"><img src="images/video-what-matters-most.jpg" alt="" loading="lazy" width="640" height="1138"><span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time" aria-hidden="true">0:25</span></span>
+        <span class="post__body"><span class="tag">Families</span><span class="post__title">What Matters Most to You</span></span>
       </a>
     </div>
+    <p class="center-link"><a href="https://www.facebook.com/kinderacademyaz/reels" target="_blank" rel="noopener">See more on Facebook</a></p>
   </div>
 </section>
 
@@ -516,6 +512,10 @@
   <a href="#tour" class="btn btn--primary">Schedule a Tour</a>
 </div>
 
-<script src="main.js" defer></script>
+<script src="main.js?v=20261204" defer></script>
+<dialog class="player" aria-label="Video player">
+  <button class="player__close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <video controls playsinline preload="none"></video>
+</dialog>
 </body>
 </html>

@@ -221,6 +221,29 @@
     });
   });
 
+  /* Videos: open in one shared player; plain link to the file without JS */
+  const player = document.querySelector('.player');
+  if (player && player.showModal) {
+    const video = player.querySelector('video');
+    document.querySelectorAll('a[data-video]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        video.src = a.href;
+        player.setAttribute('aria-label', `Video: ${a.dataset.video}`);
+        player.showModal();
+        document.documentElement.style.overflow = 'hidden';
+        video.play().catch(() => {});
+      });
+    });
+    player.querySelector('.player__close').addEventListener('click', () => player.close());
+    player.addEventListener('click', (e) => { if (e.target === player) player.close(); });
+    player.addEventListener('close', () => {
+      video.pause(); video.removeAttribute('src'); video.load();
+      document.documentElement.style.overflow = '';
+    });
+  }
+
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();
